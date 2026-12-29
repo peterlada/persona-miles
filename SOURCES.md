@@ -20,7 +20,21 @@ Collected on 29 December 2026.
 | [Reid Miles](https://en.wikipedia.org/wiki/Reid_Miles) and [Blue Note covers](https://en.wikipedia.org/wiki/Album_covers_of_Blue_Note_Records) | Type as the picture, one or two colours, hard crops | CC BY-SA 4.0 |
 | [Reid Miles, a retrospective](https://readymag.com/designstories/reid-miles/renaissance-typography) | How those covers were made | All rights reserved, as far as we know |
 | [International Typographic Style](https://en.wikipedia.org/wiki/International_Typographic_Style) and [De Stijl](https://en.wikipedia.org/wiki/De_Stijl) | Two schools of strict limits | CC BY-SA 4.0 |
+| [The Graphic Design of Blue Note Records](https://thesis.ncad.ie/T2204_The%20graphic%20design%20of%20Blue%20Note%20Records_NC00179841.pdf) (PDF) | A 1999 thesis that takes the covers apart: grid, type, photography | All rights reserved, as far as we know |
 | [Ten principles for good design](https://www.vitsoe.com/gb/about/good-design) | Dieter Rams on restraint | CC BY-NC-ND 4.0 |
+
+## Delight
+
+From Panic, the studio in Portland that makes Transmit, Nova and Prompt for the Mac, iPhone and iPad, and the Playdate console. What Miles should learn here is how a serious tool can be a pleasure to use.
+
+| Source | What it is for | Licence |
+|---|---|---|
+| [Panic's blog](https://blog.panic.com/) | About 40 posts on how the apps, icons, sounds and launches were made, such as [15 Secrets of Transmit](https://blog.panic.com/15-secrets-of-transmit/), [Spinner Rage](https://blog.panic.com/spinner-rage/), [Violet Beep](https://blog.panic.com/violet-beep/) and [The Panic Status Board](https://blog.panic.com/the-panic-status-board/) | All rights reserved, as far as we know |
+| [The Story of Playdate](https://blog.panic.com/the-story-of-playdate/) | One playful product, from idea to launch | As above |
+| [Transmit](https://panic.com/transmit/), [Nova](https://nova.app/), [Prompt](https://panic.com/prompt/) and [Playdate](https://play.date/) | How the products present themselves | As above |
+| [Two essays](https://panic.com/extras/essays) by the founders | What they admired before they started | As above |
+| [An interview with Neven Mrgan](https://shawnblanc.net/?p=2449) | A Panic designer on how he works | As above |
+| [Fantasy Meets Reality](https://cabel.com/fantasy-meets-reality/) by Cabel Sasser | Why a lovely design has to survive real people | As above |
 
 ## Craft
 
@@ -44,7 +58,7 @@ Collected on 29 December 2026.
 
 ## Wanted, not collected
 
-Paid books, to be used only from a copy we own:
+Paid books, to be used only from a copy we own. Put one in `library/` and Miles will learn it (see the [README](README.md)):
 
 - *Refactoring UI*, Adam Wathan and Steve Schoger
 - *The Elements of Typographic Style*, Robert Bringhurst

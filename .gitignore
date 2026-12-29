@@ -1,5 +1,6 @@
 .DS_Store
 __pycache__/
+.pytest_cache/
 
-# Copies of the sources, for reading only: never committed.
+# Your books, their text and the notes on them: never committed.
 library/

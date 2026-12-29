@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+
+# Copies of the sources, for reading only: never committed.
+library/

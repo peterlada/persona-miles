@@ -1,0 +1,53 @@
+# Sources for Miles
+
+What Miles will be taught from. This is a list of links: the texts themselves belong to their authors and aren't copied here. Miles's notes will be written in our own words, each with the page it came from.
+
+Collected on 29 December 2026.
+
+## Working from a project's own instructions
+
+| Source | What it is for | Licence |
+|---|---|---|
+| [DESIGN.md specification](https://github.com/google-labs-code/design.md) | A plain-text format for a project's visual identity: what a good set of design instructions contains | Apache 2.0 |
+| [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 134 analyses of well-known sites in that format. For learning how a design system is described, not for copying a brand | MIT; the brands belong to their owners |
+| [awesome-claude-design](https://github.com/VoltAgent/awesome-claude-design) | The same idea, for Claude Design | MIT |
+
+## A point of view
+
+| Source | What it is for | Licence |
+|---|---|---|
+| [frontend-design skill](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | Making deliberate choices, and avoiding the look of generated pages | Apache 2.0 |
+| [Reid Miles](https://en.wikipedia.org/wiki/Reid_Miles) and [Blue Note covers](https://en.wikipedia.org/wiki/Album_covers_of_Blue_Note_Records) | Type as the picture, one or two colours, hard crops | CC BY-SA 4.0 |
+| [Reid Miles, a retrospective](https://readymag.com/designstories/reid-miles/renaissance-typography) | How those covers were made | All rights reserved, as far as we know |
+| [International Typographic Style](https://en.wikipedia.org/wiki/International_Typographic_Style) and [De Stijl](https://en.wikipedia.org/wiki/De_Stijl) | Two schools of strict limits | CC BY-SA 4.0 |
+| [Ten principles for good design](https://www.vitsoe.com/gb/about/good-design) | Dieter Rams on restraint | CC BY-NC-ND 4.0 |
+
+## Craft
+
+| Source | What it is for | Licence |
+|---|---|---|
+| [Designing for the Web](https://designingfortheweb.co.uk/) | Mark Boulton on research, type, colour and layout | CC BY-NC-ND 4.0 |
+| [Practical Typography](https://practicaltypography.com/) | Matthew Butterick's rules for text | All rights reserved, as far as we know |
+| [Learn Responsive Design](https://web.dev/learn/design) | Layout, type, images and theming across screens | CC BY 4.0 |
+| [Web Design Primer](https://pressbooks.library.torontomu.ca/webdesign) | Styles, semantics and animation | CC BY 4.0 |
+
+## Usable by everyone
+
+| Source | What it is for | Licence |
+|---|---|---|
+| [WCAG 2.2](https://www.w3.org/TR/WCAG22/) | The accessibility standard, with its measurable minimums | W3C document licence |
+| [Learn Accessibility](https://web.dev/learn/accessibility) | Colour, type, motion, focus and forms in practice | CC BY 4.0 |
+| [Inclusive Design Principles](https://inclusivedesignprinciples.info/) | Designing for different situations and abilities | Not stated on the page |
+| [Government design principles](https://www.gov.uk/guidance/government-design-principles) | Start with user needs, do less | OGL 3.0 |
+| [Ten usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) | Jakob Nielsen's checklist for reviews | All rights reserved |
+| [Laws of UX](https://lawsofux.com/) | How perception and memory shape an interface | CC BY-NC-ND 4.0 |
+
+## Wanted, not collected
+
+Paid books, to be used only from a copy we own:
+
+- *Refactoring UI*, Adam Wathan and Steve Schoger
+- *The Elements of Typographic Style*, Robert Bringhurst
+- *Grid Systems in Graphic Design*, Josef Müller-Brockmann
+- *Blue Note: The Album Cover Art*, Graham Marsh, Felix Cromey and Glyn Callingham
+- *Every Layout*, Heydon Pickering and Andy Bell

@@ -143,6 +143,9 @@ def test_pages_without_text_are_marked_and_can_be_drawn(tmp_path):
     assert "[[page 1]]" in text and "look at it" in text
     picture = Path(run(tmp_path, "page", "scan", "1").strip())
     assert picture.read_bytes().startswith(b"\x89PNG")
+    small = picture.stat().st_size
+    run(tmp_path, "page", "scan", "1", "--zoom", "2")
+    assert picture.stat().st_size > small
     assert "pages 1 to 1" in run(tmp_path, "page", "scan", "2", ok=False)
 
 

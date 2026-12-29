@@ -26,13 +26,15 @@ Say what you are about to read and how long it is. If it is over about 100,000 w
 
 ## 2. Read it
 
-Read every part of a source, in order, one part at a time. `[[page 12]]` and `[[Chapter 3]]` mark where the text came from. `page 12` is the twelfth page of the PDF, whatever number is printed on it; cite that one.
+Read every part of a source, in order, one part at a time, with the file-reading tool: shell output gets cut off. `[[page 12]]` and `[[Chapter 3]]` mark where the text came from. `page 12` is the twelfth page of the PDF, whatever number is printed on it; cite that one.
 
 Where a part points to a picture, look at the picture. Where a page has no text, or the text talks about a figure that matters, draw the page and look at it, up to 20 pages at a time:
 
 ```
 uv run library.py page <name> 12-15
 ```
+
+Add `--zoom 2` or `--zoom 3` when small labels can't be read.
 
 Compare what you read with the contents page. If chapters or pages are missing, say so in the notes. Skip clutter such as menus, country lists and comments.
 

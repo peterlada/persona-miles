@@ -173,7 +173,7 @@ def read_pdf(path):
         yield f"page {number}", tidy(page) if len(page.split()) > 3 else NO_TEXT
 
 
-def draw_pages(source, name, pages, library):
+def draw_pages(source, name, pages, zoom, library):
     """Save pages of a PDF as pictures, and return where they are."""
     try:
         import pypdfium2
@@ -194,7 +194,7 @@ def draw_pages(source, name, pages, library):
         for number in range(first, last + 1):
             page = book[number - 1]
             path = folder / f"page-{number:03}.png"
-            page.render(scale=1400 / max(page.get_size())).to_pil().save(path)
+            page.render(scale=zoom * 1400 / max(page.get_size())).to_pil().save(path)
             drawn.append(path)
     return drawn
 
@@ -325,6 +325,7 @@ def main():
     page = commands.add_parser("page")
     page.add_argument("name")
     page.add_argument("pages")
+    page.add_argument("--zoom", type=float, choices=[1, 2, 3], default=1)
     commands.add_parser("learned").add_argument("name")
     commands.add_parser("use").add_argument("folder")
     args = parser.parse_args()
@@ -352,7 +353,9 @@ def main():
         sys.exit(f"No source is called {args.name}. Known: {', '.join(sources) or 'none'}")
 
     if args.command == "page":
-        print(*draw_pages(sources[args.name], args.name, args.pages, library), sep="\n")
+        print(
+            *draw_pages(sources[args.name], args.name, args.pages, args.zoom, library), sep="\n"
+        )
         return
 
     if args.command == "learned":

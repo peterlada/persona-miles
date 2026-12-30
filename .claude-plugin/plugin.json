@@ -1,6 +1,6 @@
 {
   "name": "persona-miles",
-  "description": "A designer who learns your project's own rules first, then designs with a point of view.",
+  "description": "A designer who learns your project's own rules first, then designs with a point of view. Also does a weekly soundcheck of tests, CI and architecture, if you turn it on.",
   "author": {
     "name": "peterlada",
     "url": "https://github.com/peterlada"
@@ -13,6 +13,9 @@
     "ui",
     "typography",
     "design-system",
-    "design-md"
+    "design-md",
+    "testing",
+    "ci",
+    "architecture"
   ]
 }

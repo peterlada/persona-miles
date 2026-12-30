@@ -1,0 +1,17 @@
+{
+  "description": "Once a week, and only where you turned it on, reminds Claude to run Miles's soundcheck of tests, CI and architecture.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -f \"${XDG_CONFIG_HOME:-$HOME/.config}/persona-miles/soundcheck.json\" ]; then python3 \"${CLAUDE_PLUGIN_ROOT}/skills/soundcheck/scripts/soundcheck.py\" hook; fi",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

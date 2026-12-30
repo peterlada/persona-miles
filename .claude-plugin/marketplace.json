@@ -3,12 +3,12 @@
   "owner": {
     "name": "peterlada"
   },
-  "description": "A designer who learns your project's own rules first, then designs with a point of view.",
+  "description": "A designer who learns your project's own rules first, then designs with a point of view. Also does a weekly soundcheck of tests, CI and architecture, if you turn it on.",
   "plugins": [
     {
       "name": "persona-miles",
       "source": "./",
-      "description": "A designer who learns your project's own rules first, then designs with a point of view."
+      "description": "A designer who learns your project's own rules first, then designs with a point of view. Also does a weekly soundcheck of tests, CI and architecture, if you turn it on."
     }
   ]
 }

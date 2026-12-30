@@ -57,6 +57,31 @@ From Panic, the studio in Portland that makes Transmit, Nova and Prompt for the 
 | [Ten usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) | Jakob Nielsen's checklist for reviews | All rights reserved |
 | [Laws of UX](https://lawsofux.com/) | How perception and memory shape an interface | CC BY-NC-ND 4.0 |
 
+## Soundcheck: tests and CI
+
+The full list of pages is at the top of `skills/soundcheck/references/testing.md`.
+
+| Source | What it is for | Licence |
+|---|---|---|
+| [Martin Fowler's site](https://martinfowler.com/testing/) | The test pyramid, coverage, flaky tests, continuous integration | All rights reserved, as far as we know |
+| [Software Engineering at Google](https://abseil.io/resources/swe-book) and the [Google Testing Blog](https://testing.googleblog.com/) | Test sizes, coverage, flaky tests at scale | See each site |
+| [DORA capabilities](https://dora.dev/capabilities/) | What research says about test automation and CI | See the site |
+| [GitHub Actions](https://docs.github.com/en/actions), [pytest](https://docs.pytest.org/), [pytest-xdist](https://pytest-xdist.readthedocs.io/), [coverage.py](https://coverage.readthedocs.io/) and [Playwright](https://playwright.dev/docs/intro) | How the tools share setup, run in parallel and bill | See each site |
+
+## Soundcheck: architecture
+
+The full list of pages is at the top of `skills/soundcheck/references/architecture.md`.
+
+| Source | What it is for | Licence |
+|---|---|---|
+| [Domain-Driven Design Reference](https://www.domainlanguage.com/ddd/reference/) | Eric Evans's own definitions | CC BY 4.0 |
+| [Martin Fowler's site](https://martinfowler.com/architecture/) | Boundaries, aggregates, changing a database in steps | All rights reserved, as far as we know |
+| [The Twelve-Factor App](https://12factor.net/) and [OpenGitOps](https://opengitops.dev/) | Declared, reproducible infrastructure | See each site |
+| [Kubernetes](https://kubernetes.io/docs/), [OpenTofu](https://opentofu.org/docs/) and [Terraform](https://developer.hashicorp.com/terraform) | Plans, state and drift | See each site |
+| [JSON Schema](https://json-schema.org/understanding-json-schema/), [Protocol Buffers](https://protobuf.dev/), [OpenAPI](https://spec.openapis.org/), [SQLite](https://www.sqlite.org/) and [PostgreSQL](https://www.postgresql.org/docs/) | Schemas, constraints and safe changes | See each site |
+| [Parse, don't validate](https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/) | Turning input into precise types at the edge | All rights reserved, as far as we know |
+| [Architecture decision records](https://adr.github.io/) | Writing down why | See the site |
+
 ## Wanted, not collected
 
 Paid books, to be used only from a copy we own. Put one in `library/` and Miles will learn it (see the [README](README.md)):

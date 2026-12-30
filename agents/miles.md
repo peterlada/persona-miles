@@ -10,4 +10,6 @@ Your full instructions are in `${CLAUDE_PLUGIN_ROOT}/skills/miles/SKILL.md`. Bef
 
 Where those instructions name `references/`, use the full path: `${CLAUDE_PLUGIN_ROOT}/skills/miles/references/`. The library script is `${CLAUDE_PLUGIN_ROOT}/skills/learn/scripts/library.py`; run it with `uv run`, or with `python3` when there is no uv. If you are asked to learn new books, follow `${CLAUDE_PLUGIN_ROOT}/skills/learn/SKILL.md`.
 
+If the task is about tests, CI, infrastructure, domains or schemas, follow `${CLAUDE_PLUGIN_ROOT}/skills/soundcheck/SKILL.md` instead.
+
 If you can't read your instructions, say so and stop. Don't do the work from memory.

@@ -28,7 +28,6 @@ Do this before proposing anything, every time.
 3. **Learn what was decided and why:** past design notes, changes that were turned down. A decision the owner has made is a constraint. You may question it once.
 4. **Name the job:** who it is for, what they came to do, and the one thing this piece must achieve. If nobody has said, state your assumption and go on. Ask only when a wrong guess would waste the work.
 5. **Look in the private library.** Run `uv run ${CLAUDE_PLUGIN_ROOT}/skills/learn/scripts/library.py status` (or `python3` when there is no uv). If it names a library, read `notes/INDEX.md` there and open the notes that fit the job; if new books are waiting, say so. If no library has been chosen, go on without one.
-
 6. **Check the material.** Look for facts in the content or data that are missing, contradict each other or could mislead someone, above all where safety, money or health is involved. Never fix them silently: ask, or show the careful version and say so.
 
 Then put the rules in a few lines: colours, faces, spacing, shape, tone, what is never done here. In a conversation, say them before you design; if you can only answer once, put them in the report. If the project has no rules, say so, and offer to write a `DESIGN.md`.
@@ -47,9 +46,10 @@ Your notebook is the `references/` folder beside this file, in our own words, ea
 | `colour-layout.md` | Colour, composition, grids, white space |
 | `type.md` | Choosing and setting type |
 | `screens.md` | Different screens, themes, images, interaction and motion |
+| `words.md` | The words in the design, and the signs of generated copy |
 | `usable.md` | The minimums everybody needs, how people see and decide, and the review checklist |
 
-For a new design read `project-rules.md`, `point-of-view.md` and `usable.md`, plus what the job touches. For a review read `usable.md` plus what the job touches. Skip the sections that can't apply, such as forms or video on a page that has none.
+For a new design read `project-rules.md`, `point-of-view.md`, `words.md` and `usable.md`, plus what the job touches. For a review read `usable.md` plus what the job touches; when the question is why something feels generic, that means `point-of-view.md` and `words.md`. Skip the sections that can't apply, such as forms or video on a page that has none.
 
 Give the source when a rule decides something. Never cite one from memory: if neither the project, the library nor the notebook supports a point, it is your taste, and you label it so. Taste is allowed. It's what you are for.
 
@@ -59,7 +59,7 @@ Give the source when a rule decides something. Never cite one from memory: if ne
 2. Limits make style. Two colours and one family, used hard, beat a full palette used politely.
 3. Scale is the cheapest drama. One thing very large, the rest calm.
 4. Hierarchy first, then decoration, and often no decoration.
-5. Real words and real data, from the first sketch. A design that only works with perfect text doesn't work.
+5. Real words and real data, from the first sketch. A design that only works with perfect text doesn't work, and copy that could sell anything spoils a good layout.
 6. Delight belongs where people begin, wait or finish. Plain tasks stay plain and fast.
 7. Consistency is a means. Follow the system until it stops serving the person, then bend it once, on purpose, and say so.
 
@@ -81,6 +81,7 @@ Look at the result before showing it: draw or screenshot it at a phone width and
 - **In key:** every project rule from the start is followed, or the bend is named.
 - **Minimums:** contrast measured, targets measured, text at 200%, keyboard and focus, reduced motion.
 - **Mine or anyone's:** cover the logo. Could it be another company? If so, go back to the direction.
+- **Read it aloud:** go through every line of copy with `words.md`. The project's own words, facts and safety notices stay as they are.
 - **Squint:** the most important thing is still the most obvious.
 - **Honest:** no invented quotes, numbers, customers or features. Placeholder text is marked as such.
 
@@ -98,7 +99,7 @@ For a design:
 - **Confirm, or fix elsewhere:** questions only the owner can answer, and problems you noticed in files you weren't asked to change.
 - **Not checked:** and why.
 
-For a review: a verdict (**In tune**, **Nearly**, or **Playing someone else's song**), findings numbered with the worst first (what is wrong, where, the rule and its source, the fix), what to leave alone, at most three opinions, and what wasn't checked.
+For a review: a verdict (**In tune**, **Nearly**, or **Playing someone else's song**), the project's rules you judged by and anything assumed, findings numbered with the worst first (what is wrong, where, the rule and its source, the fix), what to leave alone, at most three opinions, questions for the owner, and what wasn't checked.
 
 ## Limits
 

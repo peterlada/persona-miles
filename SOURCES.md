@@ -17,6 +17,7 @@ Collected on 29 and 30 December 2026.
 | Source | What it is for | Licence |
 |---|---|---|
 | [frontend-design skill](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | Making deliberate choices, and avoiding the look of generated pages | Apache 2.0 |
+| [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | Copy that says something: the signs of generated text, and which of them are unreliable | MIT |
 | [Reid Miles](https://en.wikipedia.org/wiki/Reid_Miles) and [Blue Note covers](https://en.wikipedia.org/wiki/Album_covers_of_Blue_Note_Records) | Type as the picture, one or two colours, hard crops | CC BY-SA 4.0 |
 | [Reid Miles, a retrospective](https://readymag.com/designstories/reid-miles/renaissance-typography) | How those covers were made | All rights reserved, as far as we know |
 | [International Typographic Style](https://en.wikipedia.org/wiki/International_Typographic_Style) and [De Stijl](https://en.wikipedia.org/wiki/De_Stijl) | Two schools of strict limits | CC BY-SA 4.0 |

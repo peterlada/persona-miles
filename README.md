@@ -6,6 +6,8 @@ Miles can also do a weekly soundcheck of a project: tests, CI time and architect
 
 The name is a nod to Miles Davis, and to Reid Miles, who designed the classic Blue Note record sleeves.
 
+[![Support on Patreon](.github/patreon.svg)](https://www.patreon.com/peterlada)
+
 ## Install
 
 In Claude Code, from a terminal:

@@ -1,0 +1,14 @@
+{
+  "name": "persona-miles",
+  "owner": {
+    "name": "peterlada"
+  },
+  "description": "A designer who learns your project's own rules first, then designs with a point of view.",
+  "plugins": [
+    {
+      "name": "persona-miles",
+      "source": "./",
+      "description": "A designer who learns your project's own rules first, then designs with a point of view."
+    }
+  ]
+}

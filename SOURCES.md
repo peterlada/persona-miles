@@ -1,8 +1,8 @@
 # Sources for Miles
 
-What Miles will be taught from. This is a list of links: the texts themselves belong to their authors and aren't copied here. Miles's notes will be written in our own words, each with the page it came from.
+What Miles was taught from. This is a list of links: the texts themselves belong to their authors and aren't copied here. The notebook in `skills/miles/references/` is in our own words, and each rule names its source.
 
-Collected on 29 December 2026.
+Collected on 29 and 30 December 2026.
 
 ## Working from a project's own instructions
 
@@ -25,7 +25,7 @@ Collected on 29 December 2026.
 
 ## Delight
 
-From Panic, the studio in Portland that makes Transmit, Nova and Prompt for the Mac, iPhone and iPad, and the Playdate console. What Miles should learn here is how a serious tool can be a pleasure to use.
+From Panic, the studio in Portland that makes Transmit, Nova and Prompt for the Mac, iPhone and iPad, and the Playdate console. What Miles learned here is how a serious tool can be a pleasure to use.
 
 | Source | What it is for | Licence |
 |---|---|---|

@@ -75,4 +75,4 @@ Reading PDFs needs [uv](https://docs.astral.sh/uv/), or Python with `pypdf`.
 
 [MIT](LICENSE), for the persona, the scripts and the notes in this repository. It doesn't cover the sources they refer to.
 
-Other personas: [Pippin](https://github.com/peterlada/persona-pippin), [Druid](https://github.com/peterlada/persona-druid), [Archie](https://github.com/peterlada/persona-archie).
+Other personas: [Pippin](https://github.com/peterlada/persona-pippin), [Druid](https://github.com/peterlada/persona-druid), [Archie](https://github.com/peterlada/persona-archie), [Gustave](https://github.com/peterlada/persona-gustave), [Charlotte](https://github.com/peterlada/persona-charlotte).
